@@ -1,0 +1,676 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Allivadha Akhila Reddy - Resume</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+            padding: 30px 15px;
+        }
+
+        .resume {
+            max-width: 850px;
+            margin: auto;
+            background-color: #ffffff;
+            padding: 40px 45px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        .header h1 {
+            font-size: 30px;
+            color: #2563eb;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px 18px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .contact-info a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* =========================
+           COMMON SECTIONS
+        ========================= */
+
+        .section {
+            margin-bottom: 24px;
+        }
+
+        .section-title {
+            font-size: 19px;
+            color: #2563eb;
+            text-transform: uppercase;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 6px;
+            margin-bottom: 14px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .objective {
+            font-size: 14px;
+            color: #444;
+            line-height: 1.7;
+            text-align: justify;
+        }
+
+        /* =========================
+           EDUCATION
+        ========================= */
+
+        .education-item {
+            margin-bottom: 14px;
+        }
+
+        .education-item h3 {
+            font-size: 15px;
+            color: #333;
+            margin-bottom: 3px;
+        }
+
+        .education-details {
+            font-size: 14px;
+            color: #555;
+        }
+
+        /* =========================
+           PROJECTS
+        ========================= */
+
+        .project-item {
+            margin-bottom: 20px;
+        }
+
+        .project-item h3 {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 7px;
+        }
+
+        .project-item ul {
+            padding-left: 20px;
+        }
+
+        .project-item li {
+            font-size: 14px;
+            color: #444;
+            margin-bottom: 4px;
+            line-height: 1.6;
+        }
+
+        /* =========================
+           TECHNICAL SKILLS
+        ========================= */
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px 20px;
+        }
+
+        .skill-item {
+            background-color: #f0f4ff;
+            padding: 9px 12px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .skill-item strong {
+            color: #2563eb;
+        }
+
+        /* =========================
+           CERTIFICATIONS
+        ========================= */
+
+        .certifications-list {
+            padding-left: 20px;
+        }
+
+        .certifications-list li {
+            font-size: 14px;
+            color: #444;
+            margin-bottom: 7px;
+        }
+
+        /* =========================
+           PERSONAL SKILLS
+        ========================= */
+
+        .soft-skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+        }
+
+        .soft-skills li {
+            background-color: #e8f5e9;
+            padding: 7px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            color: #2e7d32;
+        }
+
+        /* =========================
+           HOBBIES
+        ========================= */
+
+        .interests {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .interest-item {
+            background-color: #fff3e0;
+            padding: 7px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            color: #e65100;
+        }
+
+        /* =========================
+           DECLARATION
+        ========================= */
+
+        .declaration {
+            font-size: 14px;
+            color: #444;
+            line-height: 1.7;
+        }
+
+        .signature {
+            margin-top: 25px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+        }
+
+        /* =========================
+           MOBILE RESPONSIVE
+        ========================= */
+
+        @media (max-width: 600px) {
+
+            body {
+                padding: 10px;
+            }
+
+            .resume {
+                padding: 25px 20px;
+            }
+
+            .header h1 {
+                font-size: 23px;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 5px;
+            }
+
+            .skills-container {
+                grid-template-columns: 1fr;
+            }
+
+            .signature {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+
+        /* =========================
+           PRINT SETTINGS
+        ========================= */
+
+        @media print {
+
+            body {
+                background-color: white;
+                padding: 0;
+            }
+
+            .resume {
+                box-shadow: none;
+                max-width: 100%;
+                padding: 20px 30px;
+            }
+
+            .section {
+                page-break-inside: avoid;
+            }
+
+            a {
+                color: black;
+                text-decoration: none;
+            }
+        }
+    </style>
+</head>
+
+
+<body>
+
+    <div class="resume">
+
+        <!-- =========================
+             HEADER
+        ========================== -->
+
+        <header class="header">
+
+            <h1>Allivadha Akhila</h1>
+
+            <div class="contact-info">
+
+                <span>Narsampally, Telangana</span>
+
+                <span>|</span>
+
+                <span>
+                    Mobile:
+                    <a href="tel:+919392876529">
+                        +91 9392876529
+                    </a>
+                </span>
+
+                <span>|</span>
+
+                <span>
+                    <a href="mailto:akhilareddy2212@gmail.com">
+                        akhilareddy2212@gmail.com
+                    </a>
+                </span>
+
+                <span>|</span>
+
+                <span>
+                    <a
+                        href="https://akhilareddy-22.github.io/Akhila-Portfolio"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Portfolio Website
+                    </a>
+                </span>
+
+            </div>
+
+        </header>
+
+
+        <!-- =========================
+             CAREER OBJECTIVE
+        ========================== -->
+
+        <section class="section">
+
+            <h2 class="section-title">
+                Career Objective
+            </h2>
+
+            <p class="objective">
+                To pursue a challenging career with dedication and contribute
+                my skills and efficiency to the fullest in a professional
+                organizational environment, while continuously learning,
+                improving my technical abilities, and contributing effectively
+                to organizational growth.
+            </p>
+
+        </section>
+
+
+        <!-- =========================
+             TECHNICAL SKILLS
+        ========================== -->
+
+        <section class="section">
+
+            <h2 class="section-title">
+                Technical Skills
+            </h2>
+
+            <div class="skills-container">
+
+                <div class="skill-item">
+                    <strong>Programming Languages:</strong>
+                    Python, SQL
+                </div>
+
+                <div class="skill-item">
+                    <strong>Data Analytics Tools:</strong>
+                    Power BI, Excel
+                </div>
+
+                <div class="skill-item">
+                    <strong>Python Libraries:</strong>
+                    Pandas, NumPy
+                </div>
+
+                <div class="skill-item">
+                    <strong>Machine Learning:</strong>
+                    Scikit-learn
+                </div>
+
+                <div class="skill-item">
+                    <strong>Database:</strong>
+                    MySQL
+                </div>
+
+                <div class="skill-item">
+                    <strong>Data Visualization:</strong>
+                    Matplotlib, Seaborn
+                </div>
+
+                <div class="skill-item">
+                    <strong>Web Technologies:</strong>
+                    Django, HTML, CSS
+                </div>
+
+                <div class="skill-item">
+                    <strong>Version Control:</strong>
+                    Git, GitHub
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PROJECTS
+        ========================== -->
+
+        <section class="section">
+
+            <h2 class="section-title">
+                Projects
+            </h2>
+
+
+            <div class="project-item">
+
+                <h3>
+                    End-to-End House Price Prediction Using Machine Learning
+                </h3>
+
+                <ul>
+                    <li>
+                        Collected, cleaned, and analyzed housing data to identify
+                        the key factors affecting house prices.
+                    </li>
+
+                    <li>
+                        Performed exploratory data analysis and feature engineering
+                        to improve model performance.
+                    </li>
+
+                    <li>
+                        Developed and trained machine learning models for accurate
+                        house price prediction.
+                    </li>
+
+                    <li>
+                        Built a Flask-based web application to provide real-time
+                        house price estimates.
+                    </li>
+                </ul>
+
+            </div>
+
+
+            <div class="project-item">
+
+                <h3>
+                    Real-Time Stock Prediction & Market Analysis Using Machine Learning
+                </h3>
+
+                <ul>
+                    <li>
+                        Collected and preprocessed historical stock market data
+                        using the yFinance API.
+                    </li>
+
+                    <li>
+                        Analyzed market trends and visualized stock performance
+                        using Python libraries.
+                    </li>
+
+                    <li>
+                        Developed machine learning models to forecast stock price
+                        movements.
+                    </li>
+
+                    <li>
+                        Generated real-time predictions and insights to support
+                        data-driven investment analysis.
+                    </li>
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             EDUCATION
+        ========================== -->
+
+        <section class="section">
+
+            <h2 class="section-title">
+                Academic Qualifications
+            </h2>
+
+
+            <div class="education-item">
+
+                <h3>
+                    Bachelor of Technology in Computer Science and Engineering
+                </h3>
+
+                <p class="education-details">
+                    Malla Reddy Institute of Technology, Hyderabad
+                    | 2022 – 2026
+                    | CGPA: 8.28
+                </p>
+
+            </div>
+
+
+            <div class="education-item">
+
+                <h3>
+                    Intermediate – MPC
+                </h3>
+
+                <p class="education-details">
+                    Narayana Junior College
+                    | 2020 – 2022
+                    | Percentage: 95.7%
+                </p>
+
+            </div>
+
+
+            <div class="education-item">
+
+                <h3>
+                    Secondary School Certificate (SSC)
+                </h3>
+
+                <p class="education-details">
+                    Vishwa Bharati High School
+                    | 2020
+                    | GPA: 10.0
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CERTIFICATIONS
+        ========================== -->
+
+        <section class="section">
+
+            <h2 class="section-title">
+                Certifications & Workshops
+            </h2>
+
+            <ul class="certifications-list">
+
+                <li>
+                    Generative AI & AI Agent Workshop – 10000 Coders
+                </li>
+
+                <li>
+                    Base44 Hackathon – NIAT
+                </li>
+
+                <li>
+                    AI SkillsBuild – IBM
+                </li>
+
+                <li>
+                    Excel Workshop – Connect and Code
+                </li>
+
+                <li>
+                    Master Power Query in Excel with AI – SkillEcted
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- =========================
+             PERSONAL SKILLS
+        ========================== -->
+
+        <section class="section">
+
+            <h2 class="section-title">
+                Personal Skills
+            </h2>
+
+            <ul class="soft-skills">
+
+                <li>Adaptability</li>
+
+                <li>Flexibility</li>
+
+                <li>Continuous Learning</li>
+
+                <li>Problem Solving</li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- =========================
+             HOBBIES
+        ========================== -->
+
+        <section class="section">
+
+            <h2 class="section-title">
+                Hobbies & Interests
+            </h2>
+
+            <div class="interests">
+
+                <span class="interest-item">
+                    Travelling
+                </span>
+
+                <span class="interest-item">
+                    Learning New Technologies
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             DECLARATION
+        ========================== -->
+
+        <section class="section">
+
+            <h2 class="section-title">
+                Declaration
+            </h2>
+
+            <p class="declaration">
+                I hereby declare that the information provided above is true
+                and correct to the best of my knowledge and belief.
+            </p>
+
+            <div class="signature">
+
+                <div>
+                    <strong>Place:</strong> Hyderabad
+                </div>
+
+                <div>
+                    <strong>Allivadha Akhila </strong>
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</body>
+
+</html>
+```
